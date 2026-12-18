@@ -1,17 +1,17 @@
 {
-  "period": null,
-  "updatedAt": null,
+  "period": "Aralık 2026 (18 Aralık itibarıyla)",
+  "updatedAt": "18.12.2026",
 
   "current": {
-    "uniqueListeners": null,
-    "listeningTime": null,
-    "listeningMinutes": null,
-    "tracksPlayed": null
+    "uniqueListeners": 183,
+    "listeningTime": "154 sa. 45 dk.",
+    "listeningMinutes": 9285,
+    "tracksPlayed": 2986
   },
 
   "previous": {
-    "uniqueListeners": null,
-    "listeningMinutes": null,
+    "uniqueListeners": 209,
+    "listeningMinutes": 5493,
     "tracksPlayed": null
   },
 
