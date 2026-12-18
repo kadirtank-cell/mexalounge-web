@@ -25,3 +25,62 @@
     "twitch": 3
   }
 }
+{
+  "period": "Aralık 2026 (18 Aralık itibarıyla)",
+  "updatedAt": "18.12.2026",
+
+  "current": {
+    "uniqueListeners": 183,
+    "totalListeners": 183,
+    "averageMinutes": 27.3,
+    "countryCount": 51,
+    "listeningTime": "154 sa. 45 dk.",
+    "listeningMinutes": 9285,
+    "tracksPlayed": 2986,
+    "totalTracks": 970
+  },
+
+  "previous": {
+    "uniqueListeners": 209,
+    "totalListeners": 209,
+    "averageMinutes": 23.7,
+    "countryCount": 53,
+    "listeningTime": "91 sa. 33 dk.",
+    "listeningMinutes": 5493,
+    "tracksPlayed": null
+  },
+
+  "countries": [
+    {"name": "Türkiye", "listeningSeconds": 36359},
+    {"name": "United States", "listeningSeconds": 12184},
+    {"name": "Unknown", "listeningSeconds": 7201},
+    {"name": "Spain", "listeningSeconds": 3347},
+    {"name": "Switzerland", "listeningSeconds": 3144},
+    {"name": "Ukraine", "listeningSeconds": 2581},
+    {"name": "Belgium", "listeningSeconds": 2180},
+    {"name": "Germany", "listeningSeconds": 1159},
+    {"name": "France", "listeningSeconds": 876},
+    {"name": "Netherlands", "listeningSeconds": 726}
+  ],
+
+  "previousCountries": [
+    {"name": "United States", "listeningSeconds": 20223},
+    {"name": "Türkiye", "listeningSeconds": 11883},
+    {"name": "France", "listeningSeconds": 22681},
+    {"name": "Italy", "listeningSeconds": 18780},
+    {"name": "Finland", "listeningSeconds": 14459},
+    {"name": "Spain", "listeningSeconds": 13980},
+    {"name": "Sweden", "listeningSeconds": 10500},
+    {"name": "Romania", "listeningSeconds": 7485},
+    {"name": "Germany", "listeningSeconds": 7380},
+    {"name": "Portugal", "listeningSeconds": 4799}
+  ],
+
+  "social": {
+    "instagram": 2,
+    "discord": 6,
+    "linkedin": 2,
+    "kick": 2,
+    "twitch": 3
+  }
+}
