@@ -9,343 +9,353 @@
 
 <style>
 :root {
-  --bg: #090b17;
-  --panel: #171a30;
-  --line: #343852;
-  --cyan: #00e5f5;
-  --purple: #a56aff;
-  --white: #f6f7ff;
-  --muted: #aeb5d0;
-  --green: #52e5a2;
-  --red: #ff8194;
+  --bg:#090b17;
+  --panel:#171a30;
+  --line:#343852;
+  --cyan:#00e5f5;
+  --purple:#a56aff;
+  --white:#f6f7ff;
+  --muted:#aeb5d0;
+  --green:#52e5a2;
+  --red:#ff8194;
 }
 
-* { box-sizing: border-box; }
+* { box-sizing:border-box; }
 
-html { scroll-behavior: smooth; }
+html { scroll-behavior:smooth; }
 
 body {
-  margin: 0;
+  margin:0;
+  color:var(--white);
+  font:16px/1.6 system-ui,Arial,sans-serif;
   background:
-    radial-gradient(ellipse at 85% 0%, #30204e, transparent 38%),
-    radial-gradient(ellipse at 0% 45%, #083b4b, transparent 38%),
+    radial-gradient(ellipse at 85% 0%,#30204e,transparent 38%),
+    radial-gradient(ellipse at 0% 45%,#083b4b,transparent 38%),
     var(--bg);
-  color: var(--white);
-  font: 16px/1.6 system-ui, Arial, sans-serif;
 }
 
-a {
-  color: inherit;
-  text-decoration: none;
-}
-
-a:hover { color: var(--cyan); }
+a { color:inherit;text-decoration:none; }
+a:hover { color:var(--cyan); }
 
 .container {
-  width: min(1120px, calc(100% - 36px));
-  margin: auto;
+  width:min(1120px,calc(100% - 36px));
+  margin:auto;
 }
 
-/* HEADER */
-
 header {
-  background: #090b17ee;
-  border-bottom: 1px solid var(--line);
+  background:#090b17ee;
+  border-bottom:1px solid var(--line);
 }
 
 .nav {
-  min-height: 76px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
+  min-height:76px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
 }
 
 .brand {
-  font-size: 18px;
-  font-weight: 900;
-  letter-spacing: 2px;
+  font-size:18px;
+  font-weight:900;
+  letter-spacing:2px;
 }
 
-.brand span { color: var(--cyan); }
+.brand span { color:var(--cyan); }
 
 .nav-link {
-  color: var(--muted);
-  font-size: 14px;
+  font-size:14px;
+  color:var(--muted);
 }
 
-/* HERO */
-
-.hero { padding: 85px 0 65px; }
+.hero { padding:85px 0 65px; }
 
 .eyebrow {
-  color: var(--cyan);
-  font-size: 12px;
-  font-weight: 800;
-  letter-spacing: 3px;
-  text-transform: uppercase;
+  color:var(--cyan);
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:3px;
+  text-transform:uppercase;
 }
 
 h1 {
-  font-size: clamp(43px, 7vw, 78px);
-  line-height: 1.07;
-  letter-spacing: -4px;
-  margin: 20px 0;
+  font-size:clamp(43px,7vw,78px);
+  line-height:1.07;
+  letter-spacing:-4px;
+  margin:20px 0;
 }
 
 .gradient {
-  background: linear-gradient(100deg, var(--cyan), var(--purple));
-  background-clip: text;
-  -webkit-background-clip: text;
-  color: transparent;
+  background:linear-gradient(100deg,var(--cyan),var(--purple));
+  background-clip:text;
+  -webkit-background-clip:text;
+  color:transparent;
 }
 
 .lead {
-  font-size: 19px;
-  color: #c4c9e0;
-  max-width: 730px;
+  font-size:19px;
+  color:#c4c9e0;
+  max-width:730px;
 }
 
 .period {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  margin-top: 22px;
-  padding: 9px 17px;
-  border: 1px solid #514878;
-  border-radius: 30px;
-  background: #19172e;
-  color: #d8d4f1;
-  font-size: 13px;
+  display:inline-flex;
+  align-items:center;
+  margin-top:22px;
+  padding:9px 17px;
+  border:1px solid #514878;
+  border-radius:30px;
+  background:#19172e;
+  color:#d8d4f1;
+  font-size:13px;
 }
 
-/* SECTIONS */
+.month-selector {
+  display:flex;
+  align-items:center;
+  gap:14px;
+  flex-wrap:wrap;
+  margin-top:22px;
+}
+
+.month-selector label {
+  color:var(--muted);
+  font-size:14px;
+  font-weight:700;
+}
+
+.month-selector select {
+  background:#19172e;
+  color:var(--white);
+  border:1px solid #514878;
+  border-radius:12px;
+  padding:12px 18px;
+  font:inherit;
+  cursor:pointer;
+}
+
+.month-selector select:focus {
+  outline:2px solid var(--cyan);
+  outline-offset:2px;
+}
 
 section {
-  padding: 65px 0;
-  border-top: 1px solid #292d45;
+  padding:65px 0;
+  border-top:1px solid #292d45;
 }
 
-.section-head { margin-bottom: 30px; }
+.section-head { margin-bottom:30px; }
 
 h2 {
-  font-size: clamp(28px, 4vw, 43px);
-  letter-spacing: -2px;
-  line-height: 1.2;
-  margin: 10px 0 15px;
+  font-size:clamp(28px,4vw,43px);
+  letter-spacing:-2px;
+  line-height:1.2;
+  margin:10px 0 15px;
 }
 
 p {
-  color: var(--muted);
-  margin: 0 0 16px;
+  color:var(--muted);
+  margin:0 0 16px;
 }
 
-/* STAT CARDS */
-
 .grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 18px;
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:18px;
 }
 
 .card {
-  background: linear-gradient(145deg, #1c2039, #121527);
-  border: 1px solid var(--line);
-  border-radius: 18px;
-  padding: 28px;
-  min-width: 0;
+  background:linear-gradient(145deg,#1c2039,#121527);
+  border:1px solid var(--line);
+  border-radius:18px;
+  padding:28px;
+  min-width:0;
 }
 
-.card:hover { border-color: #575080; }
+.card:hover { border-color:#575080; }
 
 .card-icon {
-  font-size: 27px;
-  margin-bottom: 16px;
+  font-size:27px;
+  margin-bottom:16px;
 }
 
 .card-value {
-  font-size: clamp(28px, 3.5vw, 43px);
-  font-weight: 850;
-  line-height: 1.2;
-  letter-spacing: -1.5px;
-  color: var(--cyan);
-  overflow-wrap: anywhere;
+  font-size:clamp(28px,3.5vw,43px);
+  font-weight:850;
+  line-height:1.2;
+  letter-spacing:-1.5px;
+  color:var(--cyan);
+  overflow-wrap:anywhere;
 }
 
-.card:nth-child(2) .card-value { color: var(--purple); }
+.card:nth-child(2) .card-value {
+  color:var(--purple);
+}
 
 .card-label {
-  font-size: 16px;
-  font-weight: 700;
-  margin-top: 12px;
+  font-size:16px;
+  font-weight:700;
+  margin-top:12px;
 }
 
 .card-description {
-  font-size: 13px;
-  color: var(--muted);
-  margin-top: 8px;
+  font-size:13px;
+  color:var(--muted);
+  margin-top:8px;
 }
 
-/* LIVE */
-
 .live-panel {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 25px;
-  flex-wrap: wrap;
-  background: linear-gradient(120deg, #20203e, #111528);
-  border: 1px solid #4b4979;
-  border-radius: 22px;
-  padding: 35px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:25px;
+  flex-wrap:wrap;
+  background:linear-gradient(120deg,#20203e,#111528);
+  border:1px solid #4b4979;
+  border-radius:22px;
+  padding:35px;
 }
 
 .live-label {
-  color: var(--cyan);
-  font-size: 13px;
-  font-weight: 800;
-  letter-spacing: 2px;
+  color:var(--cyan);
+  font-size:13px;
+  font-weight:800;
+  letter-spacing:2px;
 }
 
 .live-value {
-  font-size: clamp(40px, 6vw, 65px);
-  font-weight: 850;
-  line-height: 1.2;
-  color: var(--white);
-  overflow-wrap: anywhere;
+  font-size:clamp(40px,6vw,65px);
+  font-weight:850;
+  line-height:1.2;
+  overflow-wrap:anywhere;
 }
 
 .live-status {
-  font-size: 13px;
-  color: var(--muted);
+  font-size:13px;
+  color:var(--muted);
 }
 
 .live-dot {
-  display: inline-block;
-  width: 9px;
-  height: 9px;
-  border-radius: 50%;
-  background: var(--green);
-  margin-right: 8px;
+  display:inline-block;
+  width:9px;
+  height:9px;
+  border-radius:50%;
+  background:var(--green);
+  margin-right:8px;
 }
-
-/* GROWTH */
 
 .growth {
-  margin-top: 12px;
-  font-size: 14px;
-  font-weight: 700;
+  margin-top:12px;
+  font-size:14px;
+  font-weight:700;
 }
 
-.growth.up { color: var(--green); }
-.growth.down { color: var(--red); }
-.growth.neutral { color: var(--muted); }
-
-/* COUNTRIES */
+.growth.up { color:var(--green); }
+.growth.down { color:var(--red); }
+.growth.neutral { color:var(--muted); }
 
 .country-row {
-  display: grid;
-  grid-template-columns: 150px 1fr 90px;
-  align-items: center;
-  gap: 18px;
-  margin-bottom: 22px;
+  display:grid;
+  grid-template-columns:150px 1fr 115px;
+  align-items:center;
+  gap:18px;
+  margin-bottom:22px;
 }
 
 .country-name {
-  font-size: 14px;
-  font-weight: 650;
+  font-size:14px;
+  font-weight:650;
 }
 
 .bar {
-  height: 11px;
-  background: #292c43;
-  border-radius: 20px;
-  overflow: hidden;
+  height:11px;
+  background:#292c43;
+  border-radius:20px;
+  overflow:hidden;
 }
 
 .bar-fill {
-  height: 100%;
-  border-radius: 20px;
-  background: linear-gradient(90deg, var(--cyan), var(--purple));
+  height:100%;
+  border-radius:20px;
+  background:linear-gradient(90deg,var(--cyan),var(--purple));
 }
 
 .country-count {
-  font-size: 14px;
-  text-align: right;
-  color: var(--muted);
+  font-size:13px;
+  text-align:right;
+  color:var(--muted);
 }
 
-/* SOCIAL */
-
 .social-card {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
 }
 
 .social-name {
-  font-size: 17px;
-  font-weight: 700;
+  font-size:17px;
+  font-weight:700;
 }
 
 .social-value {
-  font-size: 36px;
-  font-weight: 850;
-  color: var(--cyan);
-  margin-top: 14px;
+  font-size:36px;
+  font-weight:850;
+  color:var(--cyan);
+  margin-top:14px;
 }
 
 .social-description {
-  font-size: 13px;
-  color: var(--muted);
+  font-size:13px;
+  color:var(--muted);
 }
-
-/* INFO */
 
 .info-box {
-  background: #19172e;
-  border: 1px solid #514878;
-  border-radius: 18px;
-  padding: 25px;
+  background:#19172e;
+  border:1px solid #514878;
+  border-radius:18px;
+  padding:25px;
 }
 
-.info-box strong { color: var(--cyan); }
-
-.info-box p { margin: 8px 0 0; }
+.info-box strong { color:var(--cyan); }
+.info-box p { margin:8px 0 0; }
 
 .update-time {
-  margin-top: 20px;
-  color: var(--muted);
-  font-size: 13px;
+  margin-top:20px;
+  color:var(--muted);
+  font-size:13px;
 }
 
-/* FOOTER */
+.data-status {
+  margin-top:15px;
+  color:var(--muted);
+  font-size:12px;
+}
 
 footer {
-  text-align: center;
-  padding: 40px 20px;
-  border-top: 1px solid var(--line);
-  color: var(--muted);
-  font-size: 13px;
+  text-align:center;
+  padding:40px 20px;
+  border-top:1px solid var(--line);
+  color:var(--muted);
+  font-size:13px;
 }
 
-@media(max-width: 800px) {
-  .grid { grid-template-columns: repeat(2, 1fr); }
+@media(max-width:800px) {
+  .grid { grid-template-columns:repeat(2,1fr); }
 }
 
-@media(max-width: 600px) {
-  .hero { padding: 60px 0; }
-  h1 { letter-spacing: -2px; }
-  .grid { grid-template-columns: 1fr; }
+@media(max-width:600px) {
+  .hero { padding:60px 0; }
+  h1 { letter-spacing:-2px; }
+  .grid { grid-template-columns:1fr; }
 
   .country-row {
-    grid-template-columns: 100px 1fr 60px;
-    gap: 10px;
+    grid-template-columns:100px 1fr 90px;
+    gap:10px;
   }
 
-  .live-panel { padding: 25px; }
-  .card { padding: 24px; }
-  .brand { font-size: 15px; }
+  .live-panel { padding:25px; }
+  .card { padding:24px; }
+  .brand { font-size:15px; }
 }
 </style>
 </head>
@@ -354,28 +364,22 @@ footer {
 
 <header>
   <div class="container nav">
-
-    <a class="brand"
-       href="https://mexaloungeradio.blogspot.com/">
+    <a class="brand" href="https://mexaloungeradio.blogspot.com/">
       MEXA<span>LOUNGE</span>
     </a>
 
     <a class="nav-link"
-       href="https://mexaloungeradio.blogspot.com/"
+       href="https://kadirtank-cell.github.io/mexalounge-web/"
        target="_blank"
        rel="noopener noreferrer">
       Radio Website ↗
     </a>
-
   </div>
 </header>
 
 <main>
 
-<!-- HERO -->
-
 <div class="container hero">
-
   <div class="eyebrow">
     MEXALOUNGE RADIO / AUDIENCE STATISTICS
   </div>
@@ -392,39 +396,35 @@ footer {
   </p>
 
   <div class="period" id="reportPeriod">
-    📊 Reporting period pending
+    📊 Loading report
   </div>
 
-</div>
+  <div class="month-selector">
+    <label for="monthSelect">Reporting month</label>
+    <select id="monthSelect">
+      <option value="december">December 2026</option>
+      <option value="november">November 2026</option>
+    </select>
+  </div>
 
-<!-- OVERVIEW -->
+  <div class="data-status" id="dataStatus"></div>
+</div>
 
 <section>
 <div class="container">
 
   <div class="section-head">
     <div class="eyebrow">01 / OVERVIEW</div>
-
-    <h2>
-      Radio <span class="gradient">Performance.</span>
-    </h2>
-
-    <p>
-      Audience and broadcasting statistics
-      for the selected reporting period.
-    </p>
+    <h2>Radio <span class="gradient">Performance.</span></h2>
+    <p>Audience and broadcasting statistics for the selected reporting period.</p>
   </div>
 
   <div class="grid">
 
     <div class="card">
       <div class="card-icon">👥</div>
-      <div class="card-value" id="uniqueListeners">
-        Data pending
-      </div>
-      <div class="card-label">
-        Unique Listeners
-      </div>
+      <div class="card-value" id="uniqueListeners">Data pending</div>
+      <div class="card-label">Unique Listeners</div>
       <div class="card-description">
         Unique listeners during the reporting period.
       </div>
@@ -432,12 +432,8 @@ footer {
 
     <div class="card">
       <div class="card-icon">⏱️</div>
-      <div class="card-value" id="listeningHours">
-        Data pending
-      </div>
-      <div class="card-label">
-        Total Listening Time
-      </div>
+      <div class="card-value" id="listeningHours">Data pending</div>
+      <div class="card-label">Total Listening Time</div>
       <div class="card-description">
         Combined listening time across all listeners.
       </div>
@@ -445,48 +441,57 @@ footer {
 
     <div class="card">
       <div class="card-icon">🎵</div>
-      <div class="card-value" id="tracksPlayed">
-        Data pending
-      </div>
-      <div class="card-label">
-        Tracks Played
-      </div>
+      <div class="card-value" id="tracksPlayed">Data pending</div>
+      <div class="card-label">Total Plays</div>
       <div class="card-description">
-        Total track plays during the reporting period.
+        Total content plays during the reporting period.
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">🌍</div>
+      <div class="card-value" id="countryCount">Data pending</div>
+      <div class="card-label">Listener Countries</div>
+      <div class="card-description">
+        Number of countries represented by listeners.
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">📊</div>
+      <div class="card-value" id="averageMinutes">Data pending</div>
+      <div class="card-label">Average Listening Time</div>
+      <div class="card-description">
+        Average listening duration reported by SonicPanel.
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">🎧</div>
+      <div class="card-value" id="totalListeners">Data pending</div>
+      <div class="card-label">Total Listeners</div>
+      <div class="card-description">
+        Total listener count reported by SonicPanel.
       </div>
     </div>
 
   </div>
-
 </div>
 </section>
 
-<!-- LIVE LISTENERS -->
-
 <section>
 <div class="container">
-
   <div class="section-head">
     <div class="eyebrow">02 / LIVE BROADCAST</div>
-
-    <h2>
-      On Air <span class="gradient">Right Now.</span>
-    </h2>
+    <h2>On Air <span class="gradient">Right Now.</span></h2>
   </div>
 
   <div class="live-panel">
-
     <div>
-      <div class="live-label">
-        ● LIVE LISTENERS
-      </div>
-
-      <div class="live-value" id="liveListeners">
-        Data pending
-      </div>
-
+      <div class="live-label">● LIVE LISTENERS</div>
+      <div class="live-value" id="liveListeners">Data pending</div>
       <div class="live-status" id="liveStatus">
-        Waiting for SonicPanel connection
+        Checking SonicPanel connection
       </div>
     </div>
 
@@ -494,161 +499,80 @@ footer {
       <span class="live-dot"></span>
       Mexalounge Radio 24/7
     </div>
-
   </div>
-
 </div>
 </section>
 
-<!-- MONTHLY GROWTH -->
-
 <section>
 <div class="container">
-
   <div class="section-head">
     <div class="eyebrow">03 / MONTHLY GROWTH</div>
-
-    <h2>
-      Tracking Our<br>
-      <span class="gradient">Progress.</span>
-    </h2>
-
-    <p>
-      A comparison between the current
-      and previous reporting periods.
-    </p>
+    <h2>Tracking Our <span class="gradient">Progress.</span></h2>
+    <p>December performance compared with November.</p>
   </div>
 
   <div class="grid">
-
     <div class="card">
       <div class="card-icon">📈</div>
-      <div class="card-label">
-        Listener Growth
-      </div>
-
-      <div class="growth neutral" id="listenerGrowth">
-        Data pending
-      </div>
+      <div class="card-label">Listener Growth</div>
+      <div class="growth neutral" id="listenerGrowth">Data pending</div>
     </div>
 
     <div class="card">
       <div class="card-icon">⏳</div>
-      <div class="card-label">
-        Listening Time Growth
-      </div>
-
-      <div class="growth neutral" id="hoursGrowth">
-        Data pending
-      </div>
+      <div class="card-label">Listening Time Growth</div>
+      <div class="growth neutral" id="hoursGrowth">Data pending</div>
     </div>
 
     <div class="card">
       <div class="card-icon">🎶</div>
-      <div class="card-label">
-        Track Play Growth
-      </div>
-
-      <div class="growth neutral" id="tracksGrowth">
-        Data pending
-      </div>
+      <div class="card-label">Total Plays Growth</div>
+      <div class="growth neutral" id="tracksGrowth">Data pending</div>
     </div>
-
   </div>
-
 </div>
 </section>
 
-<!-- COUNTRIES -->
-
 <section>
 <div class="container">
-
   <div class="section-head">
     <div class="eyebrow">04 / AUDIENCE GEOGRAPHY</div>
-
-    <h2>
-      Where Are Our<br>
-      <span class="gradient">Listeners?</span>
-    </h2>
-
-    <p>
-      Audience distribution by country.
-    </p>
+    <h2>Where Are Our <span class="gradient">Listeners?</span></h2>
+    <p>Total listening time by country. Top 10 countries.</p>
   </div>
 
-  <div class="info-box" id="countryBox">
-    Data pending
-  </div>
-
+  <div class="info-box" id="countryBox">Data pending</div>
 </div>
 </section>
 
-<!-- SOCIAL MEDIA -->
-
 <section>
 <div class="container">
-
   <div class="section-head">
     <div class="eyebrow">05 / SOCIAL MEDIA</div>
-
-    <h2>
-      Our Digital <span class="gradient">Community.</span>
-    </h2>
-
-    <p>
-      The size of the Mexalounge Radio community
-      across social media platforms.
-    </p>
+    <h2>Our Digital <span class="gradient">Community.</span></h2>
+    <p>Mexalounge Radio's social media community.</p>
   </div>
 
-  <div class="grid" id="socialGrid">
-
-    <div class="card">
-      Social media data pending
-    </div>
-
-  </div>
-
+  <div class="grid" id="socialGrid"></div>
 </div>
 </section>
 
-<!-- DATA SOURCES -->
-
 <section>
 <div class="container">
-
   <div class="eyebrow">06 / DATA SOURCES</div>
-
-  <h2>
-    Transparent <span class="gradient">Reporting.</span>
-  </h2>
+  <h2>Transparent <span class="gradient">Reporting.</span></h2>
 
   <div class="info-box">
-
     <strong>📊 Statistics Sources</strong>
-
-    <p>
-      Radio statistics are sourced from
-      SonicPanel broadcasting reports.
-    </p>
-
-    <p>
-      Social media follower counts
-      are updated separately.
-    </p>
-
-    <p>
-      Live listener statistics are refreshed
-      automatically whenever available.
-    </p>
-
+    <p>Radio statistics are sourced from SonicPanel reports.</p>
+    <p>Social media follower counts are updated separately.</p>
+    <p>Live listener statistics are refreshed when available.</p>
+    <p>December 2026 data is provisional as of December 18.</p>
   </div>
 
   <div class="update-time" id="lastUpdate">
     Last updated: Data pending
   </div>
-
 </div>
 </section>
 
@@ -662,119 +586,198 @@ footer {
 </footer>
 
 <script>
+"use strict";
 
-/* =========================================
-   SETTINGS
-========================================= */
+/* DATA SOURCES */
 
 const DATA_URL = "./statistics.json";
 
 const SONICPANEL_URL =
   "https://radyohost.ugnhosting.com/cp/get_info.php?p=8018";
 
-const numberFormat =
-  new Intl.NumberFormat("en-US");
-
 const $ = id => document.getElementById(id);
+
+const numberFormat = new Intl.NumberFormat("en-US");
 
 const hasValue = value =>
   value !== null &&
   value !== undefined &&
-  value !== "" &&
-  (
-    typeof value !== "number" ||
-    Number.isFinite(value)
-  );
+  value !== "";
+
+/*
+  FALLBACK DATA
+
+  Used when statistics.json cannot be reached.
+  When JSON is available, the latest values from that file are used.
+*/
+
+const FALLBACK_DATA = {
+  period:"December 2026 (as of December 18)",
+  updatedAt:"18.12.2026",
+
+  current:{
+    totalListeners:183,
+    uniqueListeners:183,
+    averageMinutes:27.3,
+    countryCount:51,
+    listeningTime:"154h 45m",
+    listeningMinutes:9285,
+    tracksPlayed:2986,
+    totalTracks:970
+  },
+
+  previous:{
+    totalListeners:209,
+    uniqueListeners:209,
+    averageMinutes:23.7,
+    countryCount:53,
+    listeningTime:"91h 33m",
+    listeningMinutes:5493,
+    tracksPlayed:null,
+    totalTracks:null
+  },
+
+  countries:[
+    {name:"Turkey",listeningSeconds:363539},
+    {name:"United States",listeningSeconds:121441},
+    {name:"Unknown",listeningSeconds:72060},
+    {name:"Spain",listeningSeconds:33479},
+    {name:"Switzerland",listeningSeconds:31440},
+    {name:"Ukraine",listeningSeconds:25801},
+    {name:"Belgium",listeningSeconds:21720},
+    {name:"Germany",listeningSeconds:11639},
+    {name:"France",listeningSeconds:8760},
+    {name:"Netherlands",listeningSeconds:7261}
+  ],
+
+  previousCountries:[
+    {name:"United States",listeningSeconds:202023},
+    {name:"Turkey",listeningSeconds:118923},
+    {name:"France",listeningSeconds:22681},
+    {name:"Italy",listeningSeconds:18780},
+    {name:"Finland",listeningSeconds:14459},
+    {name:"Spain",listeningSeconds:13980},
+    {name:"Sweden",listeningSeconds:10500},
+    {name:"Romania",listeningSeconds:7485},
+    {name:"Germany",listeningSeconds:7380},
+    {name:"Portugal",listeningSeconds:4799}
+  ],
+
+  social:{
+    instagram:2,
+    discord:6,
+    linkedin:null,
+    kick:null,
+    twitch:null
+  }
+};
+
+let statisticsData = FALLBACK_DATA;
+
+/* FORMATTING */
 
 function displayNumber(value) {
-  return hasValue(value) && Number.isFinite(Number(value))
-    ? numberFormat.format(Number(value))
-    : "Data pending";
+  if (!hasValue(value) || !Number.isFinite(Number(value))) {
+    return "Data pending";
+  }
+
+  return numberFormat.format(Number(value));
 }
 
-function displayText(value) {
-  return hasValue(value)
-    ? String(value)
-    : "Data pending";
+function formatListeningTime(minutes) {
+  if (!hasValue(minutes) || !Number.isFinite(Number(minutes))) {
+    return "Data pending";
+  }
+
+  const total = Math.floor(Number(minutes));
+  const hours = Math.floor(total / 60);
+  const mins = total % 60;
+
+  return `${hours}h ${mins}m`;
 }
 
-/* =========================================
-   MONTHLY STATISTICS
-========================================= */
+function formatCountryDuration(seconds) {
+  const total = Math.floor(Number(seconds));
+  const hours = Math.floor(total / 3600);
+  const minutes = Math.floor((total % 3600) / 60);
+  const secs = total % 60;
 
-async function loadStatistics() {
+  return `${hours}h ${minutes}m ${secs}s`;
+}
 
-  try {
+/* MONTH SELECTION */
 
-    const response = await fetch(
-      DATA_URL + "?t=" + Date.now(),
-      {cache:"no-store"}
-    );
+function renderSelectedMonth() {
+  const isDecember = $("monthSelect").value === "december";
+  const data = statisticsData;
 
-    if (!response.ok) {
-      throw new Error("Unable to load statistics JSON");
-    }
+  const selected = isDecember ? data.current : data.previous;
 
-    const data = await response.json();
+  const countries = isDecember
+    ? data.countries
+    : data.previousCountries;
 
-    const current = data.current || {};
-    const previous = data.previous || {};
+  $("reportPeriod").textContent = isDecember
+    ? "📊 December 2026 (as of December 18)"
+    : "📊 November 2026";
 
-    $("reportPeriod").textContent =
-      "📊 " + displayText(data.period);
+  $("uniqueListeners").textContent =
+    displayNumber(selected?.uniqueListeners);
 
-    $("uniqueListeners").textContent =
-      displayNumber(current.uniqueListeners);
+  $("totalListeners").textContent =
+    displayNumber(selected?.totalListeners);
 
-    $("listeningHours").textContent =
-      displayText(current.listeningTime);
+  $("listeningHours").textContent =
+    formatListeningTime(selected?.listeningMinutes);
 
-    $("tracksPlayed").textContent =
-      displayNumber(current.tracksPlayed);
+  $("tracksPlayed").textContent =
+    displayNumber(selected?.tracksPlayed);
 
-    $("lastUpdate").textContent =
-      "Last updated: " +
-      displayText(data.updatedAt);
+  $("countryCount").textContent =
+    displayNumber(selected?.countryCount);
 
+  $("averageMinutes").textContent =
+    hasValue(selected?.averageMinutes)
+      ? Number(selected.averageMinutes).toLocaleString("en-US") + " min"
+      : "Data pending";
+
+  $("lastUpdate").textContent =
+    "Last data update: " +
+    (data.updatedAt || "Unknown");
+
+  if (isDecember) {
     setGrowth(
       "listenerGrowth",
-      current.uniqueListeners,
-      previous.uniqueListeners
+      data.current?.uniqueListeners,
+      data.previous?.uniqueListeners
     );
 
     setGrowth(
       "hoursGrowth",
-      current.listeningMinutes,
-      previous.listeningMinutes
+      data.current?.listeningMinutes,
+      data.previous?.listeningMinutes
     );
 
     setGrowth(
       "tracksGrowth",
-      current.tracksPlayed,
-      previous.tracksPlayed
+      data.current?.tracksPlayed,
+      data.previous?.tracksPlayed
     );
-
-    renderCountries(data.countries);
-    renderSocial(data.social);
-
-  } catch(error) {
-
-    console.warn(
-      "Unable to load statistics:",
-      error
-    );
-
+  } else {
+    ["listenerGrowth","hoursGrowth","tracksGrowth"].forEach(id => {
+      $(id).className = "growth neutral";
+      $(id).textContent = "October data unavailable";
+    });
   }
+
+  renderCountries(countries);
+  renderSocial(data.social);
 }
 
-/* =========================================
-   GROWTH CALCULATION
-========================================= */
+/* GROWTH CALCULATION */
 
 function setGrowth(id,current,previous) {
-
   const element = $(id);
-
   element.className = "growth neutral";
 
   if (
@@ -793,49 +796,37 @@ function setGrowth(id,current,previous) {
       Number(previous)) * 100;
 
   if (percent > 0) {
-
     element.className = "growth up";
-
-    element.textContent =
-      "▲ " + percent.toFixed(1) + "%";
-
+    element.textContent = "▲ " + percent.toFixed(1) + "%";
   } else if (percent < 0) {
-
     element.className = "growth down";
-
-    element.textContent =
-      "▼ " + Math.abs(percent).toFixed(1) + "%";
-
+    element.textContent = "▼ " + Math.abs(percent).toFixed(1) + "%";
   } else {
-
     element.textContent = "0% change";
-
   }
 }
 
-/* =========================================
-   COUNTRY DISTRIBUTION
-========================================= */
+/* COUNTRY STATISTICS */
 
 function renderCountries(countries) {
-
   const box = $("countryBox");
   box.replaceChildren();
 
   if (!Array.isArray(countries) || !countries.length) {
-    box.textContent = "Ülke verileri bekleniyor";
+    box.textContent = "Country data pending";
     return;
   }
 
   const valid = countries.filter(item =>
     item &&
     typeof item.name === "string" &&
+    hasValue(item.listeningSeconds) &&
     Number.isFinite(Number(item.listeningSeconds)) &&
     Number(item.listeningSeconds) >= 0
   );
 
   if (!valid.length) {
-    box.textContent = "Ülke verileri bekleniyor";
+    box.textContent = "Country data pending";
     return;
   }
 
@@ -849,15 +840,7 @@ function renderCountries(countries) {
     1
   );
 
-  function formatDuration(seconds) {
-    const h = Math.floor(seconds / 3600);
-    const m = Math.floor((seconds % 3600) / 60);
-
-    return h + " sa. " + m + " dk.";
-  }
-
   valid.slice(0,10).forEach(item => {
-
     const row = document.createElement("div");
     row.className = "country-row";
 
@@ -870,29 +853,24 @@ function renderCountries(countries) {
 
     const fill = document.createElement("div");
     fill.className = "bar-fill";
-
     fill.style.width =
       (Number(item.listeningSeconds) / max * 100) + "%";
 
     bar.appendChild(fill);
 
-    const count = document.createElement("div");
-    count.className = "country-count";
-    count.textContent =
-      formatDuration(Number(item.listeningSeconds));
+    const duration = document.createElement("div");
+    duration.className = "country-count";
+    duration.textContent =
+      formatCountryDuration(item.listeningSeconds);
 
-    row.append(name,bar,count);
+    row.append(name,bar,duration);
     box.appendChild(row);
-
   });
 }
 
-/* =========================================
-   SOCIAL MEDIA
-========================================= */
+/* SOCIAL MEDIA */
 
 function renderSocial(social) {
-
   const grid = $("socialGrid");
   grid.replaceChildren();
 
@@ -905,7 +883,6 @@ function renderSocial(social) {
   ];
 
   platforms.forEach(([key,name,icon]) => {
-
     const card = document.createElement("div");
     card.className = "card social-card";
 
@@ -915,41 +892,88 @@ function renderSocial(social) {
 
     const value = document.createElement("div");
     value.className = "social-value";
-
-    value.textContent = displayNumber(
-      social?.[key]
-    );
+    value.textContent = displayNumber(social?.[key]);
 
     const description = document.createElement("div");
     description.className = "social-description";
-
     description.textContent =
       key === "discord" ? "Community members" : "Followers";
 
     card.append(title,value,description);
     grid.appendChild(card);
-
   });
 }
 
-/* =========================================
-   SONICPANEL LIVE LISTENERS
-========================================= */
+/* JSON LOADING */
+
+async function loadStatistics() {
+  const status = $("dataStatus");
+
+  try {
+    const response = await fetch(
+      DATA_URL + "?t=" + Date.now(),
+      {cache:"no-store"}
+    );
+
+    if (!response.ok) {
+      throw new Error("HTTP " + response.status);
+    }
+
+    const data = await response.json();
+
+    if (
+      !data ||
+      !data.current ||
+      !data.previous ||
+      !Array.isArray(data.countries) ||
+      !Array.isArray(data.previousCountries)
+    ) {
+      throw new Error("Incomplete JSON structure");
+    }
+
+    statisticsData = data;
+    status.textContent = "✓ Latest JSON data loaded";
+
+  } catch(error) {
+    statisticsData = FALLBACK_DATA;
+
+    status.textContent =
+      "⚠️ JSON connection unavailable. " +
+      "Displaying saved data from December 18, 2026.";
+
+    console.warn("JSON loading error:",error);
+  }
+
+  renderSelectedMonth();
+}
+
+/* SONICPANEL LIVE LISTENERS */
 
 async function loadLiveListeners() {
-
   const liveValue = $("liveListeners");
   const liveStatus = $("liveStatus");
 
   try {
+    const controller = new AbortController();
 
-    const response = await fetch(
-      SONICPANEL_URL + "&_t=" + Date.now(),
-      {
-        cache:"no-store",
-        signal:AbortSignal.timeout(10000)
-      }
+    const timeout = setTimeout(
+      () => controller.abort(),
+      10000
     );
+
+    let response;
+
+    try {
+      response = await fetch(
+        SONICPANEL_URL + "&_t=" + Date.now(),
+        {
+          cache:"no-store",
+          signal:controller.signal
+        }
+      );
+    } finally {
+      clearTimeout(timeout);
+    }
 
     if (!response.ok) {
       throw new Error("SonicPanel connection error");
@@ -957,7 +981,7 @@ async function loadLiveListeners() {
 
     const info = await response.json();
 
-    let listeners =
+    const listeners =
       info.listeners?.current ??
       info.currentlisteners ??
       info.current_listeners ??
@@ -969,31 +993,31 @@ async function loadLiveListeners() {
       !Number.isFinite(Number(listeners)) ||
       Number(listeners) < 0
     ) {
-      throw new Error("Listener data unavailable");
+      throw new Error("Listener count unavailable");
     }
 
-    liveValue.textContent =
-      displayNumber(listeners);
+    liveValue.textContent = displayNumber(listeners);
 
     liveStatus.textContent =
       "Last checked: " +
       new Date().toLocaleTimeString("en-GB");
 
   } catch(error) {
-
     liveStatus.textContent =
-      "Live data currently unavailable";
-
+      "Live listener data currently unavailable";
   }
 }
 
-/* =========================================
-   INITIALIZE
-========================================= */
+/* INITIALIZE */
 
-$("year").textContent =
-  new Date().getFullYear();
+$("year").textContent = new Date().getFullYear();
 
+$("monthSelect").addEventListener(
+  "change",
+  renderSelectedMonth
+);
+
+renderSelectedMonth();
 loadStatistics();
 loadLiveListeners();
 
