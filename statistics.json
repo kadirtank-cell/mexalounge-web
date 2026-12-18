@@ -1,0 +1,27 @@
+{
+  "period": null,
+  "updatedAt": null,
+
+  "current": {
+    "uniqueListeners": null,
+    "listeningTime": null,
+    "listeningMinutes": null,
+    "tracksPlayed": null
+  },
+
+  "previous": {
+    "uniqueListeners": null,
+    "listeningMinutes": null,
+    "tracksPlayed": null
+  },
+
+  "countries": [],
+
+  "social": {
+    "instagram": null,
+    "discord": null,
+    "linkedin": null,
+    "kick": null,
+    "twitch": null
+  }
+}
