@@ -12,6 +12,7 @@ Our mission is to connect electronic music listeners, DJs, producers, record lab
 
 Our music programming includes:
 
+- Techno
 - Melodic Techno
 - Progressive House
 - Afro House
