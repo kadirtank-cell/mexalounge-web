@@ -113,8 +113,8 @@
   "social": {
     "instagram": 2,
     "discord": 6,
-    "linkedin": null,
-    "kick": null,
-    "twitch": null
+    "linkedin": 2,
+    "kick": 2,
+    "twitch": 3
   }
 }
