@@ -820,34 +820,41 @@ function setGrowth(id,current,previous) {
 function renderCountries(countries) {
 
   const box = $("countryBox");
-
   box.replaceChildren();
 
   if (!Array.isArray(countries) || !countries.length) {
-    box.textContent = "Country data pending";
+    box.textContent = "Ülke verileri bekleniyor";
     return;
   }
 
   const valid = countries.filter(item =>
     item &&
     typeof item.name === "string" &&
-    Number.isFinite(Number(item.listeners)) &&
-    Number(item.listeners) >= 0
+    Number.isFinite(Number(item.listeningSeconds)) &&
+    Number(item.listeningSeconds) >= 0
   );
 
   if (!valid.length) {
-    box.textContent = "Country data pending";
+    box.textContent = "Ülke verileri bekleniyor";
     return;
   }
 
   valid.sort(
-    (a,b) => Number(b.listeners) - Number(a.listeners)
+    (a,b) => Number(b.listeningSeconds) -
+             Number(a.listeningSeconds)
   );
 
   const max = Math.max(
-    ...valid.map(item => Number(item.listeners)),
+    ...valid.map(item => Number(item.listeningSeconds)),
     1
   );
+
+  function formatDuration(seconds) {
+    const h = Math.floor(seconds / 3600);
+    const m = Math.floor((seconds % 3600) / 60);
+
+    return h + " sa. " + m + " dk.";
+  }
 
   valid.slice(0,10).forEach(item => {
 
@@ -865,13 +872,14 @@ function renderCountries(countries) {
     fill.className = "bar-fill";
 
     fill.style.width =
-      (Number(item.listeners) / max * 100) + "%";
+      (Number(item.listeningSeconds) / max * 100) + "%";
 
     bar.appendChild(fill);
 
     const count = document.createElement("div");
     count.className = "country-count";
-    count.textContent = displayNumber(item.listeners);
+    count.textContent =
+      formatDuration(Number(item.listeningSeconds));
 
     row.append(name,bar,count);
     box.appendChild(row);
