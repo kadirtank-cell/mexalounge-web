@@ -18,10 +18,10 @@
   "countries": [],
 
   "social": {
-    "instagram": null,
-    "discord": null,
-    "linkedin": null,
-    "kick": null,
-    "twitch": null
+    "instagram": 2,
+    "discord": 6,
+    "linkedin": 1,
+    "kick": 2,
+    "twitch": 3
   }
 }
